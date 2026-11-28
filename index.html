@@ -357,10 +357,9 @@ footer .links a:hover{color:#D79B7D}
           <a href="https://t.me/I_can_get_TOPIK6" target="_blank" rel="noopener" aria-label="TOPIK kanali"></a>
         </div>
         <div class="stat rv tiltable" style="--glow:#E8EFE8;transition-delay:.24s">
-          <div class="src"><i style="background:var(--forest)">▦</i>INSTAGRAM</div>
-          <div class="num" data-stat="instagram_posts">340</div>
-          <div class="lbl">post va darslar</div>
-          <a href="https://www.instagram.com/uzbek_eunhye/" target="_blank" rel="noopener" aria-label="Instagram posts"></a>
+          <div class="src"><i style="background:var(--forest)">◎</i>SAYT</div>
+          <div class="num" data-stat="site_visits">—</div>
+          <div class="lbl">saytga tashriflar</div>
         </div>
       </div>
       <div class="upd">Oxirgi yangilanish: <span id="stats-upd">2026-11-29</span></div>
@@ -371,6 +370,12 @@ footer .links a:hover{color:#D79B7D}
       for (const u of ['https://raw.githubusercontent.com/inhekoreya-design/inhekoreya-design.github.io/main/stats.json?t=' + Date.now(), 'stats.json?t=' + Date.now()]) {
         try { const r = await fetch(u, {cache: 'no-store'}); if (r.ok) { s = await r.json(); break; } } catch (e) {}
       }
+      try {
+        let seen = false; try { seen = sessionStorage.getItem('eh_v') === '1'; } catch (e) {}
+        const r = await fetch('https://abacus.jasoncameron.dev/' + (seen ? 'get' : 'hit') + '/inhekoreya-design-github-io/visits');
+        const j = await r.json();
+        if (j && j.value != null) { s = s || {}; s.site_visits = j.value; try { sessionStorage.setItem('eh_v', '1'); } catch (e) {} }
+      } catch (e) {}
       const fmt = n => Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
       const els = [...document.querySelectorAll('[data-stat]')];
       els.forEach(el => {
