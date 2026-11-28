@@ -238,7 +238,7 @@ footer .links a:hover{color:#D79B7D}
     <div class="menu">
       <a href="#top">BOSH SAHIFA</a>
       <a href="#about">MEN HAQIMDA</a>
-      <a href="#channels">KOREYS TILI</a>
+      <a href="#anon">ANONIM SAVOL</a>
       <a href="#channels">KANALLAR</a>
     </div>
     <a class="pill" href="https://t.me/Uzbek_EunHye" target="_blank" rel="noopener">Telegramga o‘tish ↗</a>
@@ -313,6 +313,40 @@ footer .links a:hover{color:#D79B7D}
         <div class="step"><span class="n">01</span><div><strong>Tarjimonlik</strong><span>Toshkent davlat sharqshunoslik universiteti · Tarjima nazariyasi va amaliyoti</span></div></div>
         <div class="step"><span class="n">02</span><div><strong>Tarjimon bo‘lib ishlash</strong><span>Bir necha yillik amaliy tajriba</span></div></div>
         <div class="step"><span class="n">03</span><div><strong>Ta’lim magistraturasi</strong><span>Janubiy Koreya</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="anon" id="anon">
+    <style>
+      .anon{padding:40px 0 120px}
+      .anon-box{position:relative;overflow:hidden;background:var(--forest);color:#FFFDF7;border-radius:32px;padding:64px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+      .anon-box::before{content:"";position:absolute;width:520px;height:520px;right:-160px;top:-200px;border-radius:50%;background:radial-gradient(circle,rgba(215,155,125,.45),transparent 65%);pointer-events:none}
+      .anon-box h2{color:#FFFDF7}
+      .anon-box p{font-size:19px;line-height:1.7;color:#DDE5DC;margin-top:20px;max-width:540px}
+      .anon-btn{margin-top:32px;background:#FFFDF7;color:var(--forest);padding:18px 30px;font-size:15px}
+      .anon-box small{display:block;margin-top:16px;font-size:13px;color:#A9BBAF}
+      .anon-art{position:relative;height:280px;perspective:900px}
+      .bub{position:absolute;padding:16px 22px;border-radius:22px 22px 22px 6px;font-weight:800;box-shadow:0 26px 40px -18px rgba(0,0,0,.45);animation:bob 6s ease-in-out infinite}
+      .bub.q{left:12%;top:8%;width:110px;height:110px;display:grid;place-items:center;font-size:58px;background:#FFFDF7;color:var(--clay);transform:rotateY(-18deg) rotateZ(-6deg)}
+      .bub.k{right:4%;top:38%;background:#E9B99D;color:#5A3328;font-family:"Noto Sans KR";font-size:20px;border-radius:22px 22px 6px 22px;animation-delay:-2s;transform:rotateY(14deg)}
+      .bub.h{left:22%;bottom:4%;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);color:#FFFDF7;font-size:17px;backdrop-filter:blur(6px);animation-delay:-4s}
+      @media (max-width:980px){.anon-box{grid-template-columns:1fr;padding:44px 28px}.anon-art{height:220px}}
+    </style>
+    <div class="wrap">
+      <div class="anon-box rv">
+        <div>
+          <div class="eyebrow" style="color:#D79B7D">ANONIM SAVOL-JAVOB</div>
+          <h2>Savolingizni anonim yuboring</h2>
+          <p>Anonim savol-javoblar bo‘lmagandi anchadan beri )) So‘rolmay turgan savollaringiz bo‘lsa, berishingiz mumkin ))</p>
+          <a class="pill anon-btn" href="https://t.me/questianonbot?start=599615918" target="_blank" rel="noopener">Anonim savol berish ↗</a>
+          <small>Savolingiz Telegram bot orqali anonim tarzda yuboriladi.</small>
+        </div>
+        <div class="anon-art" aria-hidden="true">
+          <div class="bub q">?</div>
+          <div class="bub k">익명 질문 ♡</div>
+          <div class="bub h">So‘rayvering ☺</div>
+        </div>
       </div>
     </div>
   </section>
